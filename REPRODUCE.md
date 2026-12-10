@@ -104,5 +104,5 @@ bill_versions 3,022, bill_versions_not_borne_out 54, repeals 1,412, repeals_not_
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-Every word comes from the Legislative Counsel's data; every date from its tables, history lines and chaptered bills, by
-the rules above. The work has not been reviewed line by line by a lawyer.
+Every word comes from the Legislative Counsel's data; every date from its tables, history lines and chaptered bills, by the rules above. The work
+has not been reviewed line by line by a lawyer.
